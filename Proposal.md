@@ -4,7 +4,7 @@
 
 R is a language and open-source environment that supports the full data science pipeline: data management, state-of-the-art statistics and visualisation, and production of reports and web applications. R is designed for extension by user-contributed add-on packages, creating a rich ecosystem that evolves over time. R was released under an open-source license in 1995; two years later the R Core Team (R Core) was established to maintain and develop the core codebase,whilst the Comprehensive R Archive Network (CRAN) was established to distribute R and add-on packages.
 
-The R project has been a tremendous success. CRAN has grown to over 22,000 packages. The R Journal, launched in2009, now publishes around 40 articles annually. R’s TIOBE ranking of 13 (Sep 2025) reflects its wide use relative to other research software, e.g., Fortran (12), Matlab (19), and Julia (30).
+The R project has been a tremendous success. CRAN has grown to over 22,000 packages. The R Journal, launched in 2009, now publishes around 40 articles annually. R’s TIOBE ranking of 13 (Sep 2025) reflects its wide use relative to other research software, e.g., Fortran (12), Matlab (19), and Julia (30).
 
 Despite this success, R faces significant challenges of sustainability. Since its founding, R Core has doubled to 18members, but many have shifted to a steering role. Of the 9 active committers (≥ 5 commits, Sep 2024 - Aug 2025), four have retired or will retire from full employment in 2026. Five core developers are on the CRAN Team, limiting capacity to distribute core tasks. Only one core developer is directly funded to work on R and this funding is short-term.Meanwhile, links between R Core and the wider community have weakened. The official channels for engagement—mailing lists, Bugzilla and a self-hosted SVN repository—are not those commonly used in modern software development, creating barriers for new contributors. While R enthusiasts follow new releases, they are often unsure how to contribute to development before release.
 
@@ -41,16 +41,16 @@ Several initiatives will advance good practice: implementing a code of conduct, 
 The aims and corresponding objectives are as follows:
 
 1. Build collaboration between R Core developers and R contributors with the potential to be future members of RCore.
-    * Establish a cohort of expert R contributors, mentored by R Core developers during the project to pass onexpertise and provide a pathway for succession.
+    * Establish a cohort of expert R contributors, mentored by R Core developers during the project to pass on expertise and provide a pathway for succession.
 
 2. Support broader engagement in R contribution.
     * Develop and implement a code of conduct (CoC) for the R Project.
-    * Develop infrastructure that promotes open development and facilitates community contributions via codeor comment.
+    * Develop infrastructure that promotes open development and facilitates community contributions via code or comment.
     * Sustain recent initiatives to engage new contributors such as _R Contributor Office Hours_, _R Dev Days_, the _R Development Guide_, and the _R Dev Container_.
     * Maintain existing links with EDIA-focused groups such as _Forwards_, _R-Ladies_, and _rainbowR_.
 3. Improve communication between R Core and the wider community.
     * Adopt modern tools to facilitate discussions related to R contribution.
-    * Make more use of the R Project blog and social media accounts to engage R users in the process of Rdevelopment.
+    * Make more use of the R Project blog and social media accounts to engage R users in the process of R development.
 4. Improve the sustainability of the R Foundation, the non-profit that supports the R Project.
     * Improve governance structures and processes to work more effectively and increase representation.
     * Develop new funding streams to bring in more income to support sustained development and outreach.
@@ -61,7 +61,7 @@ Sustainability is a pressing issue: four active core developers have retired or 
 
 The R Project is receiving funding from the Sovereign Tech Agency (€392k, Aug 2025–Mar 2027), supporting R Core to address technical debt. This funding has enabled the R Consortium to commit USD 100k to our project (see LoS), since they are temporarily relieved of providing financial support to R Core. Our focus on succession and sustainability complements the STA-funded work. We have considered donations, grants, services and products as income sources.Many require preparatory work, outlined in WP4; some also require a CoC, proposed under WP2. Our model combining funded and partner-sponsored mentees sets a precedent for future company support.
 
-The University of Birmingham will offer HT and EK fixed-term RSE roles if this proposal succeeds, with good prospects of extension, enabling them to continue related work at 5-10%FTE without additional funding. Their focus in this project is on infrastructure and protocols requiring up-front investment and low maintenance. Cohort mentees are committed to ongoing contributions post-RSMF: the funding allows concentrated effort, fosters inter-cohort collaboration and focuses R Core time on specific contributors. Ongoing community outreach will be distributed across the project team and other volunteers.
+The University of Birmingham will offer HT and EK fixed-term RSE roles if this proposal succeeds, with good prospects of extension, enabling them to continue related work at 5-10% FTE without additional funding. Their focus in this project is on infrastructure and protocols requiring up-front investment and low maintenance. Cohort mentees are committed to ongoing contributions post-RSMF: the funding allows concentrated effort, fosters inter-cohort collaboration and focuses R Core time on specific contributors. Ongoing community outreach will be distributed across the project team and other volunteers.
 
 ## EDIA
 
@@ -85,9 +85,9 @@ RCWG outreach has included:
 * 8 _R Dev Days_ (mixed format, 137 participants: >45% underrepresented);
 * 3 _C Study Groups_ (online, 50 participants), 4 tutorials (_useR!_ 2021 and 2024, >100 participants), monthly _R Contributor Office Hours_ (65 participants since 2022).
 
-RCWG infrastructure includes: _R Contribution Website_ ([contributor.r-project.org](https://contributor.r-project.org/)), _R Contributors Slack_, _Weblate_ for translations, _R Development Guide_, and the _R Dev Container_ (providing a development environment to use locally orthrough GitHub Codespaces).
+RCWG infrastructure includes: _R Contribution Website_ ([contributor.r-project.org](https://contributor.r-project.org/)), _R Contributors Slack_, _Weblate_ for translations, _R Development Guide_, and the _R Dev Container_ (providing a development environment to use locally or through GitHub Codespaces).
 
-This work has broadened and diversified R’s contributor base, supporting ad-hoc contributions and facilitating greaterinteraction with R Core. However, it has been less effective in fostering sustained contribution, or getting people closer to joining R Core. This project gathers R Core members, expert R developers and experienced community managers to address this challenge. We will sustain initiatives that have proved successful in engaging newcomers, whilst turning our focus to experienced developers, and work on infrastructure and governance issues, to make the core activities more open and inclusive.
+This work has broadened and diversified R’s contributor base, supporting ad-hoc contributions and facilitating greater interaction with R Core. However, it has been less effective in fostering sustained contribution, or getting people closer to joining R Core. This project gathers R Core members, expert R developers and experienced community managers to address this challenge. We will sustain initiatives that have proved successful in engaging newcomers, whilst turning our focus to experienced developers, and work on infrastructure and governance issues, to make the core activities more open and inclusive.
 
 ### Work Packages
 
@@ -95,7 +95,7 @@ The work packages below map directly to our aims and objectives.
 
 #### WP1: Mentoring Expert Contributors
 
-A cohort of expert R developers (Co-leads: Gabriel Becker, Kylie Bemis, Mikael Jagan, Jeroen Ooms; Partner-sponsoreddevelopers: see Capacity to Deliver/LoS) will dedicate time for R contribution, mentored by R Core (Co-leads: PeterDalgaard. Simon Urbanek; Other R Core: see Capacity to Deliver/LoS).
+A cohort of expert R developers (Co-leads: Gabriel Becker, Kylie Bemis, Mikael Jagan, Jeroen Ooms; Partner-sponsored developers: see Capacity to Deliver/LoS) will dedicate time for R contribution, mentored by R Core (Co-leads: Peter Dalgaard. Simon Urbanek; Other R Core: see Capacity to Deliver/LoS).
 
 1.1 Triage and Fix Issues (Mentees: 5%FTE; Mentors: 1.25%FTE)
 
@@ -150,7 +150,7 @@ Outputs:
 
 2.2.2 Enhancements discussion process (HT: 7.5%FTE, EK: 2.5%FTE, PD, SU: 0.625%FTE)
 
-Review processes from other projects, e.g., Python Enhancement Proposals, Rust’s Request for Comments. Proposeand pilot a process for R.
+Review processes from other projects, e.g., Python Enhancement Proposals, Rust’s Request for Comments. Propose and pilot a process for R.
 
 Outputs:
 * Pilot workflow
