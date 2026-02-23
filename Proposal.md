@@ -273,7 +273,7 @@ WP4: Improving governance and financing of the RF enables it to be more effectiv
 
 ## Workplan
 
-[Workplan in separate PDF]
+<img width="1000" height="707" alt="RSMF - Full Proposal - Workplan" src="https://github.com/user-attachments/assets/41ed7df0-6f7f-42dd-9c39-2569b5c28669" />
 
 ## Capability to deliver
 
